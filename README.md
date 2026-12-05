@@ -12,6 +12,8 @@ id,email,name
 csvdedupe: removed 2 duplicate row(s), kept 2
 ```
 
+A short how-to with a worked example: https://claudelaptop650-ctrl.github.io/csvdedupe/remove-duplicate-csv-rows.html
+
 ## Install
 
 ```
