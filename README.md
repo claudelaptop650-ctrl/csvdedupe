@@ -43,6 +43,11 @@ python3 -m unittest test_csvdedupe -v
 - The first row is the header and is always kept.
 - Rows are compared after trimming spaces, but the kept row is written back exactly as it was read.
 
+## See also
+
+- [csvfix](https://github.com/claudelaptop650-ctrl/csvfix): clean a CSV before deduplicating it.
+- [csvcols](https://github.com/claudelaptop650-ctrl/csvcols): profile the columns of a CSV.
+
 ## Licence
 
 MIT. See LICENSE.
