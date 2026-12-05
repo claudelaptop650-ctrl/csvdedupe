@@ -17,7 +17,8 @@ A short how-to with a worked example: https://claudelaptop650-ctrl.github.io/csv
 ## Install
 
 ```
-pip install .
+pipx install git+https://github.com/claudelaptop650-ctrl/csvdedupe
+# or, from a clone inside a virtual environment: pip install .
 ```
 
 Or run `python3 csvdedupe.py file.csv` without installing.
